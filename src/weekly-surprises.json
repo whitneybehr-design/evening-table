@@ -1,12 +1,12 @@
 {
-  "updatedOn": "2026-11-20",
+  "updatedOn": "2026-11-27",
   "featuredIds": [
-    "weekly-20261120-harissa-chicken",
-    "weekly-20261120-salmon-greens",
-    "weekly-20261120-pork-cabbage",
-    "weekly-20261120-trout-fennel",
-    "weekly-20261120-pork-apple",
-    "weekly-20261120-winter-lentil-soup"
+    "weekly-20261127-chicken-chasseur",
+    "weekly-20261127-pork-schnitzel",
+    "weekly-20261127-fennel-pork",
+    "weekly-20261127-tomato-basil-fish",
+    "weekly-20261127-chicken-blackbean-soup",
+    "weekly-20261127-mexican-bean-soup"
   ],
   "ingredients": {
     "redcurrypaste": [
@@ -209,6 +209,56 @@
       "Tomato purée",
       "Pantry",
       "g"
+    ],
+    "sage": [
+      "Fresh sage",
+      "Vegetables & herbs",
+      "bunch"
+    ],
+    "fennel": [
+      "Fennel bulb / Fenchel",
+      "Vegetables & herbs",
+      "g",
+      "veg"
+    ],
+    "apple": [
+      "Apples",
+      "Vegetables & herbs",
+      "g",
+      "veg"
+    ],
+    "mayonnaise": [
+      "Mayonnaise",
+      "Pantry",
+      "g"
+    ],
+    "greenbean": [
+      "Green beans",
+      "Vegetables & herbs",
+      "g",
+      "veg"
+    ],
+    "kale": [
+      "Kale / Federkohl",
+      "Vegetables & herbs",
+      "g",
+      "veg"
+    ],
+    "blackbean": [
+      "Black beans, cooked & drained",
+      "Pantry",
+      "g"
+    ],
+    "mildchilli": [
+      "Mild chilli powder",
+      "Spices",
+      "tsp"
+    ],
+    "avocado": [
+      "Avocados",
+      "Vegetables & herbs",
+      "g",
+      "veg"
     ]
   },
   "recipes": [
@@ -853,6 +903,217 @@
       "weekly": true,
       "note": "Adapted and doubled from Good Food (4.2/5, 110 ratings; 264 kcal per source serving). Adds a lemon-thyme yoghurt swirl and parsley; quantities are approximate for four.",
       "method": "Soften diced carrot, celery and leek in olive oil. Stir in tomato purée, chopped garlic and ground coriander for 1 minute.\nAdd rinsed red lentils and vegetable bouillon; simmer 25–30 minutes until lentils and vegetables are tender. Blend about a third for a thicker, rustic texture.\nMix yoghurt with lemon zest and thyme leaves. Season the soup with lemon juice and pepper, then finish each bowl with the yoghurt and parsley."
+    },
+    {
+      "id": "weekly-20261127-chicken-chasseur",
+      "name": "Chicken chasseur with extra mushrooms & carrots",
+      "active": 20,
+      "total": 110,
+      "base": 4,
+      "protein": "chicken",
+      "style": "French",
+      "complexity": "confident",
+      "ingredients": {
+        "chickenthighbone": 800,
+        "mushroom": 400,
+        "carrot": 300,
+        "onion": 150,
+        "garlic": 2,
+        "oil": 5,
+        "butter": 15,
+        "redwine": 225,
+        "tomatopuree": 30,
+        "thyme": 0.25,
+        "chickenstock": 500
+      },
+      "months": [
+        9,
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "source": "https://www.bbcgoodfood.com/recipes/one-pot-chicken-chasseur",
+      "weekly": true,
+      "note": "Adapted from James Martin’s Good Food recipe (4.8/5, 659 ratings). Adds carrots and extra mushrooms and uses less butter; quantities scale from four. Chicken is likely available at Coop; product stock is not verified.",
+      "method": "Pat the bone-in chicken thighs dry, season, and brown in a lidded casserole with the oil and half the butter, about 5 minutes per side. Lift out. Soften the chopped onion and carrots in the pan; add garlic and mushrooms and cook until they start to colour.\\nStir in the tomato purée and red wine, reduce by about half, then add thyme and chicken stock. Return the thighs, cover and simmer gently until tender and cooked through, about 45–55 minutes depending on size.\\nLift out the chicken and rapidly reduce the sauce until glossy. Return the thighs and spoon over the sauce to serve."
+    },
+    {
+      "id": "weekly-20261127-pork-schnitzel",
+      "name": "Pork schnitzel, tomato-caper sauce & green beans",
+      "active": 20,
+      "total": 40,
+      "base": 4,
+      "protein": "pork",
+      "style": "Italian",
+      "complexity": "confident",
+      "ingredients": {
+        "porksteak": 600,
+        "breadcrumbs": 100,
+        "parmesan": 50,
+        "sage": 0.2,
+        "egg": 1,
+        "tomato": 600,
+        "oil": 30,
+        "capers": 10,
+        "lemon": 1,
+        "greenbean": 500
+      },
+      "months": [
+        8,
+        9,
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "source": "https://www.bbcgoodfood.com/recipes/pork-schnitzel-tomato-caper-sauce",
+      "weekly": true,
+      "note": "Adapted from Mary Cadogan’s Good Food recipe (4.8/5, 6 ratings). Uses less frying oil and adds green beans; seasoning and produce weights are estimates.",
+      "method": "Pound the pork loin steaks between baking paper until evenly thin. Season. Mix breadcrumbs, finely grated Parmesan and chopped sage; dip each piece in beaten egg, then press into the crumbs.\\nFor the sauce, simmer chopped tomatoes with a little olive oil until just softened; stir in chopped capers and lemon juice. Steam or blanch green beans until crisp-tender.\\nShallow-fry the schnitzels in a measured film of oil, about 3–4 minutes per side, until golden and cooked through. Scatter with crisp-fried sage leaves if you have a little extra oil, and serve with the tomato-caper sauce and beans."
+    },
+    {
+      "id": "weekly-20261127-fennel-pork",
+      "name": "Lemon-fennel pork chops with apple-walnut slaw",
+      "active": 15,
+      "total": 20,
+      "base": 4,
+      "protein": "pork",
+      "style": "British",
+      "complexity": "simple",
+      "ingredients": {
+        "porksteak": 600,
+        "lemon": 1,
+        "fennelseed": 1,
+        "oil": 8,
+        "fennel": 300,
+        "apple": 150,
+        "onion": 100,
+        "mayonnaise": 20,
+        "greekyoghurt": 30,
+        "walnut": 40,
+        "blackpepper": 0.25
+      },
+      "months": [
+        8,
+        9,
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "source": "https://www.bbcgoodfood.com/recipes/8091/fragrant-pork-with-fennel-slaw",
+      "weekly": true,
+      "note": "Adapted from Good Food (4.8/5, 6 ratings). Uses a lighter yoghurt-mayonnaise dressing and a smaller amount of walnuts. Fennel, apple and pork suit the season; exact Coop stock varies.",
+      "method": "Rub pork loin steaks with lemon zest and crushed fennel seed. Sear in a hot pan with the measured oil, about 3 minutes per side; season and rest while you make the slaw.\\nShave fennel and thinly slice apple and onion. Toss with lemon juice, Greek yoghurt, a little mayonnaise and black pepper.\\nFold in chopped walnuts, taste for salt and acidity, and serve the pork with its resting juices and crunchy slaw."
+    },
+    {
+      "id": "weekly-20261127-tomato-basil-fish",
+      "name": "Tomato-baked fish with pesto crumbs & green vegetables",
+      "active": 10,
+      "total": 35,
+      "base": 4,
+      "protein": "fish",
+      "style": "Italian",
+      "complexity": "simple",
+      "ingredients": {
+        "canTomato": 800,
+        "balsamic": 15,
+        "pesto": 45,
+        "breadcrumbs": 30,
+        "cod": 560,
+        "greenbean": 320,
+        "broccoli": 320
+      },
+      "months": [
+        9,
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "source": "https://www.bbcgoodfood.com/recipes/baked-fish-tomatoes-basil-crispy-crumbs",
+      "weekly": true,
+      "note": "Adapted from Lucy Netherton’s Good Food recipe (4.7/5, 35 ratings). Uses tinned chopped tomatoes instead of tinned cherry tomatoes for easy Coop sourcing; estimated ingredient quantities otherwise follow the four-serving recipe. A lean, vegetable-forward dinner.",
+      "method": "Heat the oven to 200°C (180°C fan). Stir chopped tomatoes with balsamic vinegar, one spoonful of pesto, salt and pepper in a roasting dish; bake for 10 minutes.\\nMix the remaining pesto with breadcrumbs. Nestle the white fish into the tomato sauce and top with the pesto crumbs. Bake 12–15 minutes, until the fish flakes and the topping is crisp.\\nMeanwhile boil or steam green beans and broccoli until just tender. Serve alongside the fish and spoon over the tomato pan juices."
+    },
+    {
+      "id": "weekly-20261127-chicken-blackbean-soup",
+      "name": "Black bean, chicken & kale soup with lime",
+      "active": 15,
+      "total": 35,
+      "base": 4,
+      "protein": "chicken",
+      "style": "Mexican inspired",
+      "complexity": "simple",
+      "ingredients": {
+        "chicken": 500,
+        "oil": 20,
+        "garlic": 2,
+        "coriander": 0.5,
+        "lime": 1,
+        "cumin": 2,
+        "chilli": 0.25,
+        "canTomato": 400,
+        "blackbean": 240,
+        "chickenstock": 600,
+        "kale": 175,
+        "feta": 50
+      },
+      "months": [
+        9,
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "source": "https://www.bbcgoodfood.com/recipes/spiced-black-bean-chicken-soup-kale",
+      "weekly": true,
+      "note": "Adapted from Jane Hornby’s Good Food recipe (4.8/5, 65 ratings). Uses raw chicken breast, simmered directly in the soup, rather than ready-cooked chicken; bean weight is cooked and drained. Leave the chilli out or serve it separately for your son.",
+      "method": "Soften chopped garlic and coriander stalks in olive oil. Stir in cumin, lime zest and optional chilli, then add tomatoes, drained black beans and chicken stock. Bring to a simmer.\\nCut chicken into bite-size pieces and poach gently in the soup until cooked through, about 10–12 minutes. Mash some of the beans against the pan to thicken it.\\nAdd shredded kale for the final 5 minutes. Season with lime juice, then finish with coriander leaves and a little crumbled feta."
+    },
+    {
+      "id": "weekly-20261127-mexican-bean-soup",
+      "name": "Mexican black bean soup with carrot & quick guacamole",
+      "active": 15,
+      "total": 35,
+      "base": 4,
+      "protein": "vegetarian",
+      "style": "Mexican",
+      "complexity": "simple",
+      "ingredients": {
+        "oil": 20,
+        "onion": 300,
+        "pepper": 200,
+        "carrot": 300,
+        "garlic": 4,
+        "mildchilli": 1,
+        "corianderseed": 2,
+        "cumin": 2,
+        "canTomato": 800,
+        "blackbean": 480,
+        "stock": 400,
+        "avocado": 300,
+        "coriander": 0.5,
+        "lime": 1
+      },
+      "months": [
+        9,
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "source": "https://www.bbcgoodfood.com/recipes/mexican-bean-soup-guacamole",
+      "weekly": true,
+      "note": "Adapted from Sara Buenfeld’s Good Food recipe (4.8/5, 153 ratings). Doubled to four portions, uses drained bean weight and prepared vegetable bouillon instead of powder plus can water, and adds carrot for more vegetables. Add chilli to taste.",
+      "method": "Soften chopped onion, pepper and diced carrot in olive oil for 8–10 minutes. Add garlic, mild chilli powder, ground coriander and cumin; stir until fragrant.\\nAdd chopped tomatoes, drained black beans and vegetable stock. Cover and simmer about 15 minutes until the carrot is tender; mash a few beans to thicken the broth and season to taste.\\nMash avocado with chopped coriander and lime juice. Spoon the quick guacamole over each bowl and finish with extra lime."
     }
   ]
 }
