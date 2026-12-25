@@ -79,6 +79,7 @@ assert.equal((element('[data-day-settings]').innerHTML.match(/data-slot-time=/g)
 s.custom.push({...a.recipe('greek'),id:'future-recipe',complexity:undefined});assert.equal(a.complexity(a.recipe('future-recipe')),'confident');
 a.slot(mixedDates[0]).time=1;a.ensurePlan();assert.equal(a.slot(mixedDates[0]).recipe,null);a.render();assert.match(element('[data-content]').innerHTML,/No meal fits/);
 s.view='library';s.library='all';a.render();assert.match(element('[data-content]').innerHTML,/pizza/i);
+const retiredIndex=a.RECIPES.findIndex(r=>r.id===retired.id);if(retiredIndex>=0)a.RECIPES.splice(retiredIndex,1);s.saved=s.saved.filter(id=>id!==retired.id);
 console.log('PASS: 60 recipes; independent daily time and complexity; matching swaps; fresh mixes; empty states; full collection.');
 
 // Hidden recipes must be excluded everywhere suggestions can come from, even saved favourites.
