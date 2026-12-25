@@ -1,12 +1,12 @@
 {
-  "updatedOn": "2026-11-27",
+  "updatedOn": "2026-12-25",
   "featuredIds": [
-    "weekly-20261127-chicken-chasseur",
-    "weekly-20261127-pork-schnitzel",
-    "weekly-20261127-fennel-pork",
-    "weekly-20261127-tomato-basil-fish",
-    "weekly-20261127-chicken-blackbean-soup",
-    "weekly-20261127-mexican-bean-soup"
+    "weekly-20261225-mustard-artichoke-chicken",
+    "weekly-20261225-crisp-chicken-red-cabbage",
+    "weekly-20261225-calvados-pork-fennel",
+    "weekly-20261225-pork-mushroom-pan",
+    "weekly-20261225-trout-orange-sweet-potato",
+    "weekly-20261225-fennel-orange-bean-soup"
   ],
   "ingredients": {
     "redcurrypaste": [
@@ -259,6 +259,85 @@
       "Vegetables & herbs",
       "g",
       "veg"
+    ],
+    "bacon": [
+      "Pork bacon / Lardons de porc",
+      "Meat & fish",
+      "g"
+    ],
+    "cookedlentil": [
+      "Cooked Puy lentils",
+      "Pantry",
+      "g"
+    ],
+    "horseradish": [
+      "Creamed horseradish",
+      "Pantry",
+      "g"
+    ],
+    "beetroot": [
+      "Raw beetroot / Betterave crue",
+      "Vegetables & herbs",
+      "g",
+      "veg"
+    ],
+    "sweetpotato": [
+      "Sweet potatoes",
+      "Vegetables & herbs",
+      "g",
+      "veg"
+    ],
+    "lettuce": [
+      "Little Gem or small lettuce",
+      "Vegetables & herbs",
+      "g",
+      "veg"
+    ],
+    "artichoke": [
+      "Jerusalem artichokes / Topinambur",
+      "Vegetables & herbs",
+      "g",
+      "veg"
+    ],
+    "porkchop": [
+      "Pork chops / Schweinskoteletts, boneless",
+      "Meat & fish",
+      "g"
+    ],
+    "porkfillet": [
+      "Pork fillet / Schweinsfilet",
+      "Meat & fish",
+      "g"
+    ],
+    "calvados": [
+      "Calvados / apple brandy",
+      "Pantry",
+      "ml"
+    ],
+    "applejuice": [
+      "Apple juice, unsweetened",
+      "Pantry",
+      "ml"
+    ],
+    "cornflour": [
+      "Cornflour / Maizena",
+      "Pantry",
+      "g"
+    ],
+    "sultana": [
+      "Sultanas",
+      "Pantry",
+      "g"
+    ],
+    "bread": [
+      "Wholegrain bread",
+      "Pantry",
+      "g"
+    ],
+    "redwinevinegar": [
+      "Red wine vinegar",
+      "Pantry",
+      "ml"
     ]
   },
   "recipes": [
@@ -1114,6 +1193,424 @@
       "weekly": true,
       "note": "Adapted from Sara Buenfeld’s Good Food recipe (4.8/5, 153 ratings). Doubled to four portions, uses drained bean weight and prepared vegetable bouillon instead of powder plus can water, and adds carrot for more vegetables. Add chilli to taste.",
       "method": "Soften chopped onion, pepper and diced carrot in olive oil for 8–10 minutes. Add garlic, mild chilli powder, ground coriander and cumin; stir until fragrant.\\nAdd chopped tomatoes, drained black beans and vegetable stock. Cover and simmer about 15 minutes until the carrot is tender; mash a few beans to thicken the broth and season to taste.\\nMash avocado with chopped coriander and lime juice. Spoon the quick guacamole over each bowl and finish with extra lime."
+    },
+    {
+      "id": "weekly-20261204-chicken-casserole",
+      "name": "Mustard chicken casserole with carrots, peas & herbs",
+      "active": 15,
+      "total": 55,
+      "base": 4,
+      "protein": "chicken",
+      "style": "British",
+      "complexity": "simple",
+      "ingredients": {
+        "chickenthighbone": 1000,
+        "oil": 15,
+        "springonion": 150,
+        "plainflour": 20,
+        "chickenstock": 750,
+        "carrot": 300,
+        "potato": 400,
+        "peas": 200,
+        "wholegrainmustard": 15,
+        "parsley": 0.25,
+        "salt": 0.5,
+        "blackpepper": 0.25
+      },
+      "months": [
+        11,
+        0,
+        1,
+        2
+      ],
+      "source": "https://www.bbcgoodfood.com/recipes/easy-one-pot-chicken-casserole",
+      "weekly": true,
+      "note": "Adapted from Sarah Cook’s Good Food recipe (4.7/5, 174 ratings). Uses skinless bone-in thighs; quantities are scaled to four. Coop ingredient suitability is general and stock is not checked.",
+      "method": "Brown the skinless chicken thighs in olive oil in a wide lidded pot. Stir in sliced spring-onion whites and flour; gradually whisk in hot chicken stock until smooth.\\nAdd carrot batons and halved potatoes. Simmer covered for about 20 minutes, then uncover and cook until the vegetables are tender and chicken is cooked through.\\nAdd peas for the final 5 minutes. Stir in grainy mustard, chopped parsley and the sliced spring-onion greens; season and serve."
+    },
+    {
+      "id": "weekly-20261204-pork-chestnut-pasta",
+      "name": "Pork, chestnut & rosemary pasta with wilted spinach",
+      "active": 20,
+      "total": 40,
+      "base": 4,
+      "protein": "pork",
+      "style": "Italian",
+      "complexity": "confident",
+      "ingredients": {
+        "oil": 10,
+        "onion": 120,
+        "pork": 300,
+        "chestnut": 130,
+        "garlic": 2,
+        "rosemary": 0.2,
+        "fennelseed": 0.75,
+        "redwine": 100,
+        "passata": 330,
+        "pasta": 300,
+        "parsley": 0.25,
+        "parmesan": 25,
+        "spinach": 200,
+        "salt": 0.5,
+        "blackpepper": 0.25
+      },
+      "months": [
+        9,
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "source": "https://www.bbcgoodfood.com/us/recipes/italian-sausage-chestnut-pasta",
+      "weekly": true,
+      "note": "Adapted from Jane Hornby’s Good Food recipe (4.8/5, 89 ratings). Replaces sausage meat with ground pork seasoned with fennel and rosemary, reduces the pasta portion and adds spinach. Use cooked peeled chestnuts; check that pork mince is beef-free.",
+      "method": "Soften the onion in olive oil, then add ground pork and chopped cooked chestnuts. Brown well, breaking up the meat. Add garlic, rosemary and fennel seed; cook briefly until aromatic.\\nPour in red wine and reduce by about half. Add passata and simmer gently for 10 minutes while the pasta cooks.\\nWilt spinach into the sauce. Toss with drained pasta and a splash of pasta water; finish with parsley, Parmesan and black pepper."
+    },
+    {
+      "id": "weekly-20261204-salmon-gremolata",
+      "name": "Gremolata salmon, warm lentils & spinach with horseradish",
+      "active": 15,
+      "total": 35,
+      "base": 4,
+      "protein": "fish",
+      "style": "Italian",
+      "complexity": "confident",
+      "ingredients": {
+        "garlic": 4,
+        "parsley": 0.5,
+        "lemon": 1,
+        "breadcrumbs": 60,
+        "salmon": 500,
+        "oil": 20,
+        "spinach": 300,
+        "cookedlentil": 350,
+        "cremefraiche": 25,
+        "horseradish": 25,
+        "salt": 0.5,
+        "blackpepper": 0.25
+      },
+      "months": [
+        9,
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "source": "https://www.bbcgoodfood.com/recipes/gremolata-crusted-salmon-lentils-spinach",
+      "weekly": true,
+      "note": "Adapted from Jemma Morphet’s Good Food recipe (4.8/5, 8 ratings). Uses less salmon, lentils and crème fraîche, with extra spinach for a lighter, vegetable-forward plate. Ready-cooked lentils are a practical Coop option; stock is not checked.",
+      "method": "Heat the oven to 200°C (180°C fan). Blitz two garlic cloves with most of the parsley, lemon zest, breadcrumbs, salt and pepper. Press the gremolata crumb onto the salmon, drizzle with some oil and bake for 12–15 minutes, until just cooked.\\nGently fry the sliced remaining garlic in the rest of the oil. Add spinach and cooked lentils; stir until the leaves wilt and lentils are hot.\\nFold in crème fraîche and creamed horseradish. Serve the salmon over the lentils with lemon juice and the remaining parsley."
+    },
+    {
+      "id": "weekly-20261204-cod-beetroot",
+      "name": "Roast cod with beetroot, carrot & lime-coriander salad",
+      "active": 15,
+      "total": 30,
+      "base": 4,
+      "protein": "fish",
+      "style": "Modern British",
+      "complexity": "simple",
+      "ingredients": {
+        "potato": 200,
+        "oil": 8,
+        "cod": 600,
+        "ginger": 20,
+        "lime": 2,
+        "onion": 150,
+        "carrot": 300,
+        "beetroot": 300,
+        "honey": 8,
+        "coriander": 0.25,
+        "salt": 0.25,
+        "blackpepper": 0.25
+      },
+      "months": [
+        9,
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "source": "https://www.bbcgoodfood.com/recipes/roasted-cod-with-zingy-beetroot-salad",
+      "weekly": true,
+      "note": "Adapted from Liberty Mendez’s Good Food recipe (4.8/5, 8 ratings). Keeps the modest potato amount and raw winter-root salad; quantities are scaled to four. Raw beetroot and cod are broadly Coop-friendly ingredients; availability varies.",
+      "method": "Simmer quartered potatoes until just tender, then cool and drain. Toss grated raw beetroot and carrots with finely chopped onion, lime zest and juice, a little honey, coriander and seasoning. Fold in the potatoes.\\nSet the oven to 200°C (180°C fan). Rub cod with a little olive oil and top with thin ginger slices and lime rounds. Roast 6–10 minutes, depending on thickness, until it flakes easily.\\nServe the warm cod over the crunchy beetroot salad with the pan juices and extra coriander."
+    },
+    {
+      "id": "weekly-20261204-french-chicken-peas",
+      "name": "French chicken, peas & Little Gem in light bacon jus",
+      "active": 15,
+      "total": 40,
+      "base": 4,
+      "protein": "chicken",
+      "style": "French",
+      "complexity": "simple",
+      "ingredients": {
+        "bacon": 60,
+        "chicken": 600,
+        "garlic": 2,
+        "springonion": 150,
+        "chickenstock": 300,
+        "peas": 250,
+        "lettuce": 150,
+        "cremefraiche": 30,
+        "blackpepper": 0.25,
+        "salt": 0.25
+      },
+      "months": [
+        9,
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "source": "https://tollbit.bbcgoodfood.com/recipes/518641/frenchstyle-chicken-with-peas-and-bacon",
+      "weekly": true,
+      "note": "Adapted from the Good Food team’s recipe (4.7/5, 229 ratings), following its lighter tip: half the bacon, chicken breast and half-fat crème fraîche. Uses pork bacon; check pack ingredients to avoid beef.",
+      "method": "Dry-fry chopped pork bacon until it releases its fat and turns golden. Lift it out; brown chicken breast pieces in the pan. Add sliced garlic and spring-onion whites and cook briefly.\\nPour in chicken stock, return the bacon, cover and simmer gently until the chicken is cooked through, about 12–15 minutes.\\nAdd peas and shredded Little Gem; cover for 3–4 minutes until just tender. Stir through light crème fraîche and sliced spring-onion greens; season and serve."
+    },
+    {
+      "id": "weekly-20261204-root-veg-soup",
+      "name": "Cumin-scented root vegetable & lentil soup with yoghurt",
+      "active": 15,
+      "total": 50,
+      "base": 4,
+      "protein": "vegetarian",
+      "style": "European",
+      "complexity": "simple",
+      "ingredients": {
+        "oil": 30,
+        "onion": 300,
+        "sweetpotato": 400,
+        "carrot": 300,
+        "parsnip": 300,
+        "cumin": 3,
+        "redlentil": 75,
+        "stock": 1300,
+        "milk": 300,
+        "greekyoghurt": 100,
+        "coriander": 0.25,
+        "salt": 0.5,
+        "blackpepper": 0.25
+      },
+      "months": [
+        9,
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "source": "https://www.bbcgoodfood.com/recipes/spiced-root-vegetable-soup",
+      "weekly": true,
+      "note": "Adapted from the Good Food team’s soup (4.7/5, 83 ratings). Uses red lentils for a shorter cook, omits the chilli for a mild family version and adjusts milk to taste. A winter-root vegetarian option.",
+      "method": "Soften chopped onion in olive oil for 5 minutes. Add diced sweet potato, carrot and parsnip; cook another 5 minutes with ground cumin and black pepper.\\nStir in rinsed red lentils and vegetable stock. Simmer for 25–30 minutes, until the roots and lentils are soft. Blend smooth with milk, adding a little more stock if needed.\\nReheat gently and season. Serve with a spoonful of Greek yoghurt and chopped coriander."
+    },
+    {
+      "id": "weekly-20261225-mustard-artichoke-chicken",
+      "name": "Mustard chicken with lemon, thyme & Jerusalem artichokes",
+      "active": 30,
+      "total": 100,
+      "protein": "chicken",
+      "style": "Swiss roast",
+      "complexity": "confident",
+      "ingredients": {
+        "whole": 1,
+        "artichoke": 1000,
+        "lemon": 2,
+        "thyme": 0.5,
+        "wholegrainmustard": 15,
+        "oil": 60,
+        "salt": 2,
+        "blackpepper": 0.25
+      },
+      "source": "https://fooby.ch/en/recipes/20859/chicken-with-jerusalem-artichokes-and-lemon",
+      "note": "Adapted from FOOBY. Use a small chicken of about 1.2 kg for four portions; cooking time varies with size.",
+      "method": "Heat the oven to 200°C. Flatten the chicken by removing the backbone. Rub it with mustard, half the oil, salt and pepper.\nSlice the artichokes thinly. Toss with thyme, remaining oil, thin lemon slices and zest from the second lemon. Roast in a broad dish for 20 minutes.\nSet the chicken over the vegetables and roast about 50 minutes, until the thickest part reaches 74°C. Rest briefly, carve and spoon over the lemony juices.",
+      "months": [
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "base": 4,
+      "weekly": true
+    },
+    {
+      "id": "weekly-20261225-crisp-chicken-red-cabbage",
+      "name": "Crumbed chicken, winter slaw & Dijon yoghurt",
+      "active": 30,
+      "total": 45,
+      "protein": "chicken",
+      "style": "European",
+      "complexity": "simple",
+      "ingredients": {
+        "chicken": 600,
+        "redcabbage": 500,
+        "carrot": 400,
+        "sultana": 60,
+        "yoghurt": 180,
+        "dijon": 15,
+        "redwinevinegar": 30,
+        "parmesan": 50,
+        "breadcrumbs": 80,
+        "plainflour": 20,
+        "egg": 1,
+        "oil": 30,
+        "salt": 1,
+        "blackpepper": 0.25
+      },
+      "source": "https://fooby.ch/en/recipes/25912/winter-coleslaw-with-chicken-fillets",
+      "note": "Adapted from FOOBY with extra chicken and an oven baked crumb. Allow time for the cabbage to soften in the dressing.",
+      "method": "Heat the oven to 220°C. Whisk yoghurt, Dijon, vinegar and half the Parmesan. Toss with finely shredded cabbage, grated carrot and sultanas; leave while the chicken cooks.\nSlice the chicken into even strips. Coat lightly in flour, beaten egg and breadcrumbs. Lay on an oiled tray and drizzle with the remaining oil.\nBake 15–20 minutes, turning once, until the chicken reaches 74°C. Season the slaw and serve with the remaining shaved Parmesan.",
+      "months": [
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "base": 4,
+      "weekly": true
+    },
+    {
+      "id": "weekly-20261225-calvados-pork-fennel",
+      "name": "Pork fillet with apple, fennel & sage Calvados jus",
+      "active": 35,
+      "total": 55,
+      "protein": "pork",
+      "style": "French",
+      "complexity": "confident",
+      "ingredients": {
+        "porkfillet": 700,
+        "fennel": 350,
+        "apple": 500,
+        "sage": 0.5,
+        "calvados": 75,
+        "applejuice": 150,
+        "cornflour": 6,
+        "oil": 20,
+        "salt": 1.5,
+        "blackpepper": 0.25
+      },
+      "source": "https://fooby.ch/en/recipes/18714/pork-fillets-with-calvados-sauce.html",
+      "note": "Adapted from FOOBY with less brandy. Replace it with extra apple juice if preferred.",
+      "method": "Heat the oven to 200°C. Season the pork and brown it in oil on all sides. Move to a small roasting dish.\nIn the same pan, soften thin fennel slices, then add apple wedges and sage. Mix cornflour with Calvados and juice, pour in and simmer until glossy.\nSpoon the vegetables and sauce around the pork. Roast roughly 15–20 minutes until the centre reaches 63°C, then rest at least 3 minutes. Slice and finish with the fennel fronds.",
+      "months": [
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "base": 4,
+      "weekly": true
+    },
+    {
+      "id": "weekly-20261225-pork-mushroom-pan",
+      "name": "Pork chops with garlic mushrooms & white wine",
+      "active": 30,
+      "total": 35,
+      "protein": "pork",
+      "style": "Italian",
+      "complexity": "simple",
+      "ingredients": {
+        "porkchop": 800,
+        "mushroom": 400,
+        "onion": 150,
+        "garlic": 2,
+        "wine": 100,
+        "parsley": 0.5,
+        "oil": 25,
+        "salt": 1,
+        "blackpepper": 0.25
+      },
+      "source": "https://fooby.ch/en/recipes/23499/pork-chops-with-mushrooms",
+      "note": "Adapted from FOOBY. Use boneless chops for even cooking and spoon the reduced mushroom juices over the meat.",
+      "method": "Pat the chops dry and season. Heat half the oil in a wide pan and brown the chops, turning as needed. Cook to 63°C in the centre, then rest at least 3 minutes.\nAdd the remaining oil, sliced mushrooms and chopped onion to the pan. Brown over medium high heat, then stir in minced garlic.\nPour in the wine and reduce until a little syrupy. Return the meat briefly to the pan and scatter with chopped parsley.",
+      "months": [
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "base": 4,
+      "weekly": true
+    },
+    {
+      "id": "weekly-20261225-trout-orange-sweet-potato",
+      "name": "Trout with sweet potato mash & orange sauce",
+      "active": 30,
+      "total": 70,
+      "protein": "fish",
+      "style": "European",
+      "complexity": "confident",
+      "ingredients": {
+        "trout": 600,
+        "sweetpotato": 900,
+        "orange": 1,
+        "butter": 20,
+        "harissa": 5,
+        "cream": 100,
+        "oil": 25,
+        "dill": 0.25,
+        "salt": 1,
+        "blackpepper": 0.25
+      },
+      "source": "https://fooby.ch/en/recipes/27333/trout-on-a-bed-of-sweet-potato-mash.html",
+      "note": "Adapted from FOOBY with a smaller mash and lighter orange sauce. Offer harissa separately for a mild plate.",
+      "method": "Heat the oven to 200°C. Cut the sweet potatoes into chunks, coat with some oil and roast 30–40 minutes until tender. Mash with butter and a little salt; offer harissa separately.\nDry and season the trout. Pan fry in the remaining oil, skin side down first, then turn and cook until the fish flakes and reaches 63°C.\nWarm cream with orange zest and a little juice in the pan. Reduce gently, season and spoon over the fish. Finish with dill and serve with the mash.",
+      "months": [
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "base": 4,
+      "weekly": true
+    },
+    {
+      "id": "weekly-20261225-fennel-orange-bean-soup",
+      "name": "Fennel, orange & white bean soup with garlic toast",
+      "active": 30,
+      "total": 40,
+      "protein": "vegetarian",
+      "style": "European soup",
+      "complexity": "simple",
+      "ingredients": {
+        "fennel": 600,
+        "onion": 150,
+        "garlic": 4,
+        "orange": 1,
+        "fennelseed": 1,
+        "thyme": 0.25,
+        "stock": 700,
+        "coconut": 150,
+        "beans": 400,
+        "oil": 35,
+        "bread": 200,
+        "salt": 0.75,
+        "blackpepper": 0.25
+      },
+      "source": "https://fooby.ch/en/recipes/28939/fennel-and-orange-soup-with-garlic-bread.html",
+      "note": "Adapted from FOOBY. White beans make this a more substantial vegetarian dinner. Toast the bread just before serving.",
+      "method": "Toast fennel seeds in a dry pan and crush lightly. Warm most of the oil, then soften chopped onion, half the garlic and sliced fennel with thyme.\nAdd stock, orange zest and drained beans. Simmer 20 minutes until the fennel is soft. Blend with coconut milk and orange juice, then season.\nToast the bread, rub with remaining garlic and brush with oil. Serve with the soup, crushed fennel seeds and reserved fennel fronds.",
+      "months": [
+        10,
+        11,
+        0,
+        1,
+        2
+      ],
+      "base": 4,
+      "weekly": true
     }
   ]
 }
